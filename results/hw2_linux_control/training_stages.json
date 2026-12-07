@@ -1,0 +1,26 @@
+[
+  {
+    "stage": "baseline",
+    "checkpoint": "artifacts/hw2_linux_control/baseline_fp32.pt",
+    "validation_accuracy": 0.9188,
+    "prune_ratio": 0.0
+  },
+  {
+    "stage": "pruned_10",
+    "checkpoint": "artifacts/hw2_linux_control/pruned_10.pt",
+    "validation_accuracy": 0.9148,
+    "prune_ratio": 0.1
+  },
+  {
+    "stage": "pruned_20",
+    "checkpoint": "artifacts/hw2_linux_control/pruned_20.pt",
+    "validation_accuracy": 0.9024,
+    "prune_ratio": 0.2
+  },
+  {
+    "stage": "pruned_25",
+    "checkpoint": "artifacts/hw2_linux_control/pruned_25.pt",
+    "validation_accuracy": 0.8964,
+    "prune_ratio": 0.25
+  }
+]

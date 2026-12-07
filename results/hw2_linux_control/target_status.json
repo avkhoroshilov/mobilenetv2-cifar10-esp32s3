@@ -1,0 +1,106 @@
+{
+  "quality_goal_met": true,
+  "relative_test_accuracy_drop_percent": 2.757715036112935,
+  "firmware": {
+    "build_status": "passed",
+    "target": "esp32s3",
+    "esp_idf": "5.5.2",
+    "esp_dl": "3.3.15",
+    "flash_bytes": 4194304,
+    "app_partition_bytes": 4128768,
+    "app_bytes": 3241712,
+    "app_partition_free_bytes": 887056,
+    "highest_used_flash_address_exclusive": 3307248,
+    "model_bytes": 1909376,
+    "model_sha256": "d80c00d0a70426eec696953be0fb9be3f29726b22007b2a8ca5b69db8a2e2519",
+    "sdkconfig_sha256": "3c30b064fb2f59bdecc1feef29f82e62829a003bd82ccd9b94b3ee4551712fd1",
+    "images": [
+      {
+        "offset": "0x0",
+        "path": "firmware/prebuilt/bootloader/bootloader.bin",
+        "bytes": 21056,
+        "end_address": 21056,
+        "sha256": "823640eca381a30406c6338ae7dee49afe9e6041ff672db527203659e10f189a"
+      },
+      {
+        "offset": "0x10000",
+        "path": "firmware/prebuilt/hw2_cifar10.bin",
+        "bytes": 3241712,
+        "end_address": 3307248,
+        "sha256": "4dc048b7b0a5159963146b9701921a7c0621c909817c812d49ae3e5ae8763d64"
+      },
+      {
+        "offset": "0x8000",
+        "path": "firmware/prebuilt/partition_table/partition-table.bin",
+        "bytes": 3072,
+        "end_address": 35840,
+        "sha256": "c9a826e85500d14d1854ce78e47452d4614a1be371bbd056278d2cb3398fbbfd"
+      }
+    ],
+    "full_firmware_fits_flash": true,
+    "wokwi_inference": "failed_control_test_in_user_log",
+    "device_ram_usage": "measured_in_espemu_only",
+    "physical_board_latency": "not_measured",
+    "espemu_inference": "passed"
+  },
+  "report_paragraphs": [
+    "Актуальные результаты ESP-EMU и ограничение интерпретации времени сохранены в results/hw2_espemu_m1/summary.json."
+  ],
+  "wokwi_inference": "failed_control_test_in_user_log",
+  "espemu_inference": "passed_in_user_browser_log",
+  "user_device_run": {
+    "source": "results/hw2_espemu_m1/user_uart_excerpt.log",
+    "source_kind": "user-provided UART log excerpt",
+    "host": "macOS, Apple M1, 16 GB (reported by user)",
+    "emulator": "Espressif ESP-EMU browser, workflow version 1.4.0",
+    "target": "esp32s3",
+    "model_test": "passed",
+    "completed": true,
+    "prediction": {
+      "predicted_class": 7,
+      "class_name": "horse"
+    },
+    "sample_count": 30,
+    "warmup_count_from_firmware": 5,
+    "single_control_image_repeated": true,
+    "threads": 1,
+    "p50_us": 33362,
+    "p95_us": 33368,
+    "p50_ms": 33.362,
+    "p95_ms": 33.368,
+    "minimum_us": 33359,
+    "maximum_us": 33370,
+    "memory": {
+      "before_model": {
+        "phase": "before_model",
+        "free_internal_bytes": 341659,
+        "free_psram_bytes": 8386156,
+        "minimum_free_internal_bytes": 341659,
+        "minimum_free_psram_bytes": 8386156
+      },
+      "after_model": {
+        "phase": "after_model",
+        "free_internal_bytes": 309767,
+        "free_psram_bytes": 8122348,
+        "minimum_free_internal_bytes": 275295,
+        "minimum_free_psram_bytes": 8122348
+      },
+      "after_inference": {
+        "phase": "after_inference",
+        "free_internal_bytes": 309191,
+        "free_psram_bytes": 8067880,
+        "minimum_free_internal_bytes": 275295,
+        "minimum_free_psram_bytes": 8062756
+      }
+    },
+    "model_profile_kb": {
+      "internal_ram": 26.46,
+      "psram": 310.48,
+      "flash": 1864.61
+    },
+    "profile_note": "ESP-DL memory summary for the model; excludes system-wide code and RAM.",
+    "timing_scope": "Emulated esp_timer_get_time duration of model.run only; no logging or preprocessing.",
+    "physical_latency_measured": false,
+    "accuracy_dataset_on_emulator_measured": false
+  }
+}

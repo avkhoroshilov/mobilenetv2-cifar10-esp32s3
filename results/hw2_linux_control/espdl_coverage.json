@@ -1,0 +1,6 @@
+{
+  "conv_count": 52,
+  "all_conv_inputs_and_weights_int8": true,
+  "per_tensor": true,
+  "power_of_two_scales": true
+}

@@ -1,0 +1,84 @@
+{
+  "source": "artifacts/hw2_linux_control/baseline_fp32.pt",
+  "checkpoint": "artifacts/espdl/baseline_relu.pt",
+  "metadata": {
+    "image_size": 96,
+    "classes": 10,
+    "split_sha256": "44e1be6fab6182ea3db18db3bc33847d1c9b232f490362142656fc54339622b3",
+    "source_weights": "MobileNet_V2_Weights.IMAGENET1K_V2",
+    "pruning_manifest": {},
+    "prune_ratio": 0.0,
+    "preprocessing": {
+      "resize": "PIL bilinear",
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "seed": 42,
+    "architecture": "torchvision.mobilenet_v2",
+    "training_config": {
+      "seed": 42,
+      "image_size": 96,
+      "batch_size": 64,
+      "eval_batch_size": 64,
+      "workers": 0,
+      "torch_threads": 4,
+      "warmup_epochs": 1,
+      "baseline_epochs": 3,
+      "warmup_lr": 0.001,
+      "baseline_lr": 0.0001,
+      "weight_decay": 0.0001,
+      "prune_schedule": [
+        0.1,
+        0.2,
+        0.25
+      ],
+      "recovery_epochs": 1,
+      "recovery_lr": 5e-05,
+      "calibration_size": 1000,
+      "quantization_method": "MinMax",
+      "onnx_opset": 17,
+      "benchmark_threads": 1,
+      "benchmark_warmup": 50,
+      "benchmark_iterations": 300,
+      "benchmark_rounds": 3,
+      "flash_bytes": 4194304,
+      "max_relative_accuracy_drop": 0.05
+    },
+    "training_memory_format": "channels_last",
+    "validation_accuracy": 0.9094,
+    "best_stage": "espdl_relu_recovery",
+    "best_epoch": 1,
+    "activation": "relu",
+    "parent_checkpoint": "artifacts/hw2_linux_control/baseline_fp32.pt",
+    "reference_fp32_validation_accuracy": 0.9188,
+    "espdl_adaptation": {
+      "epochs": 1,
+      "lr": 5e-05,
+      "weight_decay": 0.0001,
+      "threads": 1,
+      "validation_before_recovery": 0.69,
+      "device": "cpu"
+    }
+  },
+  "history": [
+    {
+      "stage": "espdl_relu_recovery",
+      "epoch": 1,
+      "train_loss": 0.290952242480384,
+      "train_accuracy": 0.8989333333333334,
+      "validation_accuracy": 0.9094,
+      "train_seconds": 528.0674719819999,
+      "validation_seconds": 14.678219869999339,
+      "learning_rate": 5e-05,
+      "train_samples": 45000
+    }
+  ]
+}

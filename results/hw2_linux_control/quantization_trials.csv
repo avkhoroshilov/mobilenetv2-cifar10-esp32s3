@@ -1,0 +1,4 @@
+variant,method,per_channel,validation_accuracy,model_bytes
+baseline,MinMax,False,0.7334,2426079
+baseline,MinMax,True,0.916,2649616
+pruned,MinMax,True,0.8944,2145326

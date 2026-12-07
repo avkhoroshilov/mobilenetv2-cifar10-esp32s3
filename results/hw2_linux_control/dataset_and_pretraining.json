@@ -1,0 +1,11 @@
+{
+  "dataset": "CIFAR-10",
+  "train": 45000,
+  "validation": 5000,
+  "test": 10000,
+  "archive_md5": "c58f30108f718f92721af3b95e74349a",
+  "split_sha256": "44e1be6fab6182ea3db18db3bc33847d1c9b232f490362142656fc54339622b3",
+  "pretrained_weights": "MobileNet_V2_Weights.IMAGENET1K_V2",
+  "pretrained_weights_url": "https://download.pytorch.org/models/mobilenet_v2-7ebf99e0.pth",
+  "pretrained_weights_sha256": "7ebf99e03e254b273379b23edca7ec0da9f48273b23a332b93c1c99d49e86e8f"
+}

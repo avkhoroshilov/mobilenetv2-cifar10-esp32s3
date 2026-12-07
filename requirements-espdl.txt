@@ -1,0 +1,4 @@
+# Необязательный экспорт ESP-DL. Сначала установите requirements-hw2.txt.
+# Для macOS используйте native ARM64 Python 3.11.
+esp-ppq==1.3.8
+onnxscript==0.2.1

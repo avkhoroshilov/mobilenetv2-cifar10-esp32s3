@@ -1,0 +1,79 @@
+[
+  {
+    "stage": "head_warmup",
+    "epoch": 1,
+    "train_loss": 0.6750695936838785,
+    "train_accuracy": 0.7668888888888888,
+    "validation_accuracy": 0.8148,
+    "train_seconds": 75.02462493100029,
+    "validation_seconds": 7.530011390999789,
+    "learning_rate": 0.001,
+    "train_samples": 45000
+  },
+  {
+    "stage": "baseline",
+    "epoch": 1,
+    "train_loss": 0.5073883048375447,
+    "train_accuracy": 0.8253555555555555,
+    "validation_accuracy": 0.8912,
+    "train_seconds": 222.58034462999967,
+    "validation_seconds": 5.4529783269999825,
+    "learning_rate": 0.0001,
+    "train_samples": 45000
+  },
+  {
+    "stage": "baseline",
+    "epoch": 2,
+    "train_loss": 0.3097881616221534,
+    "train_accuracy": 0.8922222222222222,
+    "validation_accuracy": 0.9144,
+    "train_seconds": 217.44370880299994,
+    "validation_seconds": 6.772515620999911,
+    "learning_rate": 7.500000000000001e-05,
+    "train_samples": 45000
+  },
+  {
+    "stage": "baseline",
+    "epoch": 3,
+    "train_loss": 0.2531757717609405,
+    "train_accuracy": 0.9130444444444444,
+    "validation_accuracy": 0.9188,
+    "train_seconds": 234.81559145099982,
+    "validation_seconds": 6.948366130000068,
+    "learning_rate": 2.5000000000000015e-05,
+    "train_samples": 45000
+  },
+  {
+    "stage": "pruned_10",
+    "epoch": 1,
+    "train_loss": 0.29180530240800645,
+    "train_accuracy": 0.8997333333333334,
+    "validation_accuracy": 0.9148,
+    "train_seconds": 312.62199099200006,
+    "validation_seconds": 5.567248985000333,
+    "learning_rate": 5e-05,
+    "train_samples": 45000
+  },
+  {
+    "stage": "pruned_20",
+    "epoch": 1,
+    "train_loss": 0.3414349966314104,
+    "train_accuracy": 0.8804444444444445,
+    "validation_accuracy": 0.9024,
+    "train_seconds": 203.98840252300033,
+    "validation_seconds": 4.9990874840004835,
+    "learning_rate": 5e-05,
+    "train_samples": 45000
+  },
+  {
+    "stage": "pruned_25",
+    "epoch": 1,
+    "train_loss": 0.3201537160926395,
+    "train_accuracy": 0.8896444444444445,
+    "validation_accuracy": 0.8964,
+    "train_seconds": 184.83476173500003,
+    "validation_seconds": 4.5914051399995515,
+    "learning_rate": 5e-05,
+    "train_samples": 45000
+  }
+]

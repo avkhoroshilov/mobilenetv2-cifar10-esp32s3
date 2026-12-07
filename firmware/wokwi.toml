@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "prebuilt/flasher_args.json"
+elf = "prebuilt/hw2_cifar10.elf"

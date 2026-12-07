@@ -1,0 +1,1302 @@
+{
+  "baseline": {
+    "trainable_parameter_count": 2236682,
+    "fp32_parameters_bytes": 8946728,
+    "mac_per_image": 55021952,
+    "largest_conv_output_elements": 221184,
+    "layers": [
+      {
+        "name": "features.0.0",
+        "kind": "conv",
+        "mac": 1990656,
+        "output_elements": 73728,
+        "shape": [
+          1,
+          32,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "features.1.conv.0.0",
+        "kind": "depthwise",
+        "mac": 663552,
+        "output_elements": 73728,
+        "shape": [
+          1,
+          32,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "features.1.conv.1",
+        "kind": "pointwise",
+        "mac": 1179648,
+        "output_elements": 36864,
+        "shape": [
+          1,
+          16,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "features.2.conv.0.0",
+        "kind": "pointwise",
+        "mac": 3538944,
+        "output_elements": 221184,
+        "shape": [
+          1,
+          96,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "features.2.conv.1.0",
+        "kind": "depthwise",
+        "mac": 497664,
+        "output_elements": 55296,
+        "shape": [
+          1,
+          96,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.2.conv.2",
+        "kind": "pointwise",
+        "mac": 1327104,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.3.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1990656,
+        "output_elements": 82944,
+        "shape": [
+          1,
+          144,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.3.conv.1.0",
+        "kind": "depthwise",
+        "mac": 746496,
+        "output_elements": 82944,
+        "shape": [
+          1,
+          144,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.3.conv.2",
+        "kind": "pointwise",
+        "mac": 1990656,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.4.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1990656,
+        "output_elements": 82944,
+        "shape": [
+          1,
+          144,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.4.conv.1.0",
+        "kind": "depthwise",
+        "mac": 186624,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          144,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.4.conv.2",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 4608,
+        "shape": [
+          1,
+          32,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.5.conv.0.0",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 27648,
+        "shape": [
+          1,
+          192,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.5.conv.1.0",
+        "kind": "depthwise",
+        "mac": 248832,
+        "output_elements": 27648,
+        "shape": [
+          1,
+          192,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.5.conv.2",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 4608,
+        "shape": [
+          1,
+          32,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.6.conv.0.0",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 27648,
+        "shape": [
+          1,
+          192,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.6.conv.1.0",
+        "kind": "depthwise",
+        "mac": 248832,
+        "output_elements": 27648,
+        "shape": [
+          1,
+          192,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.6.conv.2",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 4608,
+        "shape": [
+          1,
+          32,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.7.conv.0.0",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 27648,
+        "shape": [
+          1,
+          192,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.7.conv.1.0",
+        "kind": "depthwise",
+        "mac": 62208,
+        "output_elements": 6912,
+        "shape": [
+          1,
+          192,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.7.conv.2",
+        "kind": "pointwise",
+        "mac": 442368,
+        "output_elements": 2304,
+        "shape": [
+          1,
+          64,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.8.conv.0.0",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          384,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.8.conv.1.0",
+        "kind": "depthwise",
+        "mac": 124416,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          384,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.8.conv.2",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 2304,
+        "shape": [
+          1,
+          64,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.9.conv.0.0",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          384,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.9.conv.1.0",
+        "kind": "depthwise",
+        "mac": 124416,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          384,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.9.conv.2",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 2304,
+        "shape": [
+          1,
+          64,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.10.conv.0.0",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          384,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.10.conv.1.0",
+        "kind": "depthwise",
+        "mac": 124416,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          384,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.10.conv.2",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 2304,
+        "shape": [
+          1,
+          64,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.11.conv.0.0",
+        "kind": "pointwise",
+        "mac": 884736,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          384,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.11.conv.1.0",
+        "kind": "depthwise",
+        "mac": 124416,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          384,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.11.conv.2",
+        "kind": "pointwise",
+        "mac": 1327104,
+        "output_elements": 3456,
+        "shape": [
+          1,
+          96,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.12.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1990656,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          576,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.12.conv.1.0",
+        "kind": "depthwise",
+        "mac": 186624,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          576,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.12.conv.2",
+        "kind": "pointwise",
+        "mac": 1990656,
+        "output_elements": 3456,
+        "shape": [
+          1,
+          96,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.13.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1990656,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          576,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.13.conv.1.0",
+        "kind": "depthwise",
+        "mac": 186624,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          576,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.13.conv.2",
+        "kind": "pointwise",
+        "mac": 1990656,
+        "output_elements": 3456,
+        "shape": [
+          1,
+          96,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.14.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1990656,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          576,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.14.conv.1.0",
+        "kind": "depthwise",
+        "mac": 46656,
+        "output_elements": 5184,
+        "shape": [
+          1,
+          576,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.14.conv.2",
+        "kind": "pointwise",
+        "mac": 829440,
+        "output_elements": 1440,
+        "shape": [
+          1,
+          160,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.15.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1382400,
+        "output_elements": 8640,
+        "shape": [
+          1,
+          960,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.15.conv.1.0",
+        "kind": "depthwise",
+        "mac": 77760,
+        "output_elements": 8640,
+        "shape": [
+          1,
+          960,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.15.conv.2",
+        "kind": "pointwise",
+        "mac": 1382400,
+        "output_elements": 1440,
+        "shape": [
+          1,
+          160,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.16.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1382400,
+        "output_elements": 8640,
+        "shape": [
+          1,
+          960,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.16.conv.1.0",
+        "kind": "depthwise",
+        "mac": 77760,
+        "output_elements": 8640,
+        "shape": [
+          1,
+          960,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.16.conv.2",
+        "kind": "pointwise",
+        "mac": 1382400,
+        "output_elements": 1440,
+        "shape": [
+          1,
+          160,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.17.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1382400,
+        "output_elements": 8640,
+        "shape": [
+          1,
+          960,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.17.conv.1.0",
+        "kind": "depthwise",
+        "mac": 77760,
+        "output_elements": 8640,
+        "shape": [
+          1,
+          960,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.17.conv.2",
+        "kind": "pointwise",
+        "mac": 2764800,
+        "output_elements": 2880,
+        "shape": [
+          1,
+          320,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.18.0",
+        "kind": "pointwise",
+        "mac": 3686400,
+        "output_elements": 11520,
+        "shape": [
+          1,
+          1280,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "classifier.1",
+        "kind": "linear",
+        "mac": 12800,
+        "output_elements": 10,
+        "shape": [
+          1,
+          10
+        ]
+      }
+    ],
+    "mac_excludes": [
+      "bias",
+      "BatchNorm",
+      "activation",
+      "residual_add",
+      "pooling",
+      "preprocessing"
+    ]
+  },
+  "pruned": {
+    "trainable_parameter_count": 1785474,
+    "fp32_parameters_bytes": 7141896,
+    "mac_per_image": 43359968,
+    "largest_conv_output_elements": 165888,
+    "layers": [
+      {
+        "name": "features.0.0",
+        "kind": "conv",
+        "mac": 1990656,
+        "output_elements": 73728,
+        "shape": [
+          1,
+          32,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "features.1.conv.0.0",
+        "kind": "depthwise",
+        "mac": 663552,
+        "output_elements": 73728,
+        "shape": [
+          1,
+          32,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "features.1.conv.1",
+        "kind": "pointwise",
+        "mac": 1179648,
+        "output_elements": 36864,
+        "shape": [
+          1,
+          16,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "features.2.conv.0.0",
+        "kind": "pointwise",
+        "mac": 2654208,
+        "output_elements": 165888,
+        "shape": [
+          1,
+          72,
+          48,
+          48
+        ]
+      },
+      {
+        "name": "features.2.conv.1.0",
+        "kind": "depthwise",
+        "mac": 373248,
+        "output_elements": 41472,
+        "shape": [
+          1,
+          72,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.2.conv.2",
+        "kind": "pointwise",
+        "mac": 995328,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.3.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1548288,
+        "output_elements": 64512,
+        "shape": [
+          1,
+          112,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.3.conv.1.0",
+        "kind": "depthwise",
+        "mac": 580608,
+        "output_elements": 64512,
+        "shape": [
+          1,
+          112,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.3.conv.2",
+        "kind": "pointwise",
+        "mac": 1548288,
+        "output_elements": 13824,
+        "shape": [
+          1,
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.4.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1548288,
+        "output_elements": 64512,
+        "shape": [
+          1,
+          112,
+          24,
+          24
+        ]
+      },
+      {
+        "name": "features.4.conv.1.0",
+        "kind": "depthwise",
+        "mac": 145152,
+        "output_elements": 16128,
+        "shape": [
+          1,
+          112,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.4.conv.2",
+        "kind": "pointwise",
+        "mac": 516096,
+        "output_elements": 4608,
+        "shape": [
+          1,
+          32,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.5.conv.0.0",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          144,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.5.conv.1.0",
+        "kind": "depthwise",
+        "mac": 186624,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          144,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.5.conv.2",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 4608,
+        "shape": [
+          1,
+          32,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.6.conv.0.0",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          144,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.6.conv.1.0",
+        "kind": "depthwise",
+        "mac": 186624,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          144,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.6.conv.2",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 4608,
+        "shape": [
+          1,
+          32,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.7.conv.0.0",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 20736,
+        "shape": [
+          1,
+          144,
+          12,
+          12
+        ]
+      },
+      {
+        "name": "features.7.conv.1.0",
+        "kind": "depthwise",
+        "mac": 46656,
+        "output_elements": 5184,
+        "shape": [
+          1,
+          144,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.7.conv.2",
+        "kind": "pointwise",
+        "mac": 331776,
+        "output_elements": 2304,
+        "shape": [
+          1,
+          64,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.8.conv.0.0",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 10368,
+        "shape": [
+          1,
+          288,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.8.conv.1.0",
+        "kind": "depthwise",
+        "mac": 93312,
+        "output_elements": 10368,
+        "shape": [
+          1,
+          288,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.8.conv.2",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 2304,
+        "shape": [
+          1,
+          64,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.9.conv.0.0",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 10368,
+        "shape": [
+          1,
+          288,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.9.conv.1.0",
+        "kind": "depthwise",
+        "mac": 93312,
+        "output_elements": 10368,
+        "shape": [
+          1,
+          288,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.9.conv.2",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 2304,
+        "shape": [
+          1,
+          64,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.10.conv.0.0",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 10368,
+        "shape": [
+          1,
+          288,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.10.conv.1.0",
+        "kind": "depthwise",
+        "mac": 93312,
+        "output_elements": 10368,
+        "shape": [
+          1,
+          288,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.10.conv.2",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 2304,
+        "shape": [
+          1,
+          64,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.11.conv.0.0",
+        "kind": "pointwise",
+        "mac": 663552,
+        "output_elements": 10368,
+        "shape": [
+          1,
+          288,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.11.conv.1.0",
+        "kind": "depthwise",
+        "mac": 93312,
+        "output_elements": 10368,
+        "shape": [
+          1,
+          288,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.11.conv.2",
+        "kind": "pointwise",
+        "mac": 995328,
+        "output_elements": 3456,
+        "shape": [
+          1,
+          96,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.12.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1492992,
+        "output_elements": 15552,
+        "shape": [
+          1,
+          432,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.12.conv.1.0",
+        "kind": "depthwise",
+        "mac": 139968,
+        "output_elements": 15552,
+        "shape": [
+          1,
+          432,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.12.conv.2",
+        "kind": "pointwise",
+        "mac": 1492992,
+        "output_elements": 3456,
+        "shape": [
+          1,
+          96,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.13.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1492992,
+        "output_elements": 15552,
+        "shape": [
+          1,
+          432,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.13.conv.1.0",
+        "kind": "depthwise",
+        "mac": 139968,
+        "output_elements": 15552,
+        "shape": [
+          1,
+          432,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.13.conv.2",
+        "kind": "pointwise",
+        "mac": 1492992,
+        "output_elements": 3456,
+        "shape": [
+          1,
+          96,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.14.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1492992,
+        "output_elements": 15552,
+        "shape": [
+          1,
+          432,
+          6,
+          6
+        ]
+      },
+      {
+        "name": "features.14.conv.1.0",
+        "kind": "depthwise",
+        "mac": 34992,
+        "output_elements": 3888,
+        "shape": [
+          1,
+          432,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.14.conv.2",
+        "kind": "pointwise",
+        "mac": 622080,
+        "output_elements": 1440,
+        "shape": [
+          1,
+          160,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.15.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1036800,
+        "output_elements": 6480,
+        "shape": [
+          1,
+          720,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.15.conv.1.0",
+        "kind": "depthwise",
+        "mac": 58320,
+        "output_elements": 6480,
+        "shape": [
+          1,
+          720,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.15.conv.2",
+        "kind": "pointwise",
+        "mac": 1036800,
+        "output_elements": 1440,
+        "shape": [
+          1,
+          160,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.16.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1036800,
+        "output_elements": 6480,
+        "shape": [
+          1,
+          720,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.16.conv.1.0",
+        "kind": "depthwise",
+        "mac": 58320,
+        "output_elements": 6480,
+        "shape": [
+          1,
+          720,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.16.conv.2",
+        "kind": "pointwise",
+        "mac": 1036800,
+        "output_elements": 1440,
+        "shape": [
+          1,
+          160,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.17.conv.0.0",
+        "kind": "pointwise",
+        "mac": 1036800,
+        "output_elements": 6480,
+        "shape": [
+          1,
+          720,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.17.conv.1.0",
+        "kind": "depthwise",
+        "mac": 58320,
+        "output_elements": 6480,
+        "shape": [
+          1,
+          720,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.17.conv.2",
+        "kind": "pointwise",
+        "mac": 2073600,
+        "output_elements": 2880,
+        "shape": [
+          1,
+          320,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "features.18.0",
+        "kind": "pointwise",
+        "mac": 3686400,
+        "output_elements": 11520,
+        "shape": [
+          1,
+          1280,
+          3,
+          3
+        ]
+      },
+      {
+        "name": "classifier.1",
+        "kind": "linear",
+        "mac": 12800,
+        "output_elements": 10,
+        "shape": [
+          1,
+          10
+        ]
+      }
+    ],
+    "mac_excludes": [
+      "bias",
+      "BatchNorm",
+      "activation",
+      "residual_add",
+      "pooling",
+      "preprocessing"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+[
+  [
+    "pruned_fp32",
+    "baseline_int8",
+    "pruned_int8",
+    "baseline_fp32"
+  ],
+  [
+    "pruned_fp32",
+    "pruned_int8",
+    "baseline_int8",
+    "baseline_fp32"
+  ],
+  [
+    "baseline_int8",
+    "baseline_fp32",
+    "pruned_fp32",
+    "pruned_int8"
+  ]
+]

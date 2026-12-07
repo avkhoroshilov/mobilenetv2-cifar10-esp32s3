@@ -1,0 +1,55 @@
+{
+  "source": "results/hw2_espemu_m1/user_uart_excerpt.log",
+  "source_kind": "user-provided UART log excerpt",
+  "host": "macOS, Apple M1, 16 GB (reported by user)",
+  "emulator": "Espressif ESP-EMU browser, workflow version 1.4.0",
+  "target": "esp32s3",
+  "model_test": "passed",
+  "completed": true,
+  "prediction": {
+    "predicted_class": 7,
+    "class_name": "horse"
+  },
+  "sample_count": 30,
+  "warmup_count_from_firmware": 5,
+  "single_control_image_repeated": true,
+  "threads": 1,
+  "p50_us": 33362,
+  "p95_us": 33368,
+  "p50_ms": 33.362,
+  "p95_ms": 33.368,
+  "minimum_us": 33359,
+  "maximum_us": 33370,
+  "memory": {
+    "before_model": {
+      "phase": "before_model",
+      "free_internal_bytes": 341659,
+      "free_psram_bytes": 8386156,
+      "minimum_free_internal_bytes": 341659,
+      "minimum_free_psram_bytes": 8386156
+    },
+    "after_model": {
+      "phase": "after_model",
+      "free_internal_bytes": 309767,
+      "free_psram_bytes": 8122348,
+      "minimum_free_internal_bytes": 275295,
+      "minimum_free_psram_bytes": 8122348
+    },
+    "after_inference": {
+      "phase": "after_inference",
+      "free_internal_bytes": 309191,
+      "free_psram_bytes": 8067880,
+      "minimum_free_internal_bytes": 275295,
+      "minimum_free_psram_bytes": 8062756
+    }
+  },
+  "model_profile_kb": {
+    "internal_ram": 26.46,
+    "psram": 310.48,
+    "flash": 1864.61
+  },
+  "profile_note": "ESP-DL memory summary for the model; excludes system-wide code and RAM.",
+  "timing_scope": "Emulated esp_timer_get_time duration of model.run only; no logging or preprocessing.",
+  "physical_latency_measured": false,
+  "accuracy_dataset_on_emulator_measured": false
+}

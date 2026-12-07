@@ -1,0 +1,8 @@
+{
+  "dataset": "CIFAR-10 train",
+  "index": 24941,
+  "label": 7,
+  "label_name": "horse",
+  "predicted_class": 7,
+  "prediction_name": "horse"
+}

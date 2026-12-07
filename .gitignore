@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+data/
+artifacts/
+*.log
+pytest-of-*/
+firmware/build/
+firmware/managed_components/
+firmware/sdkconfig
+firmware/sdkconfig.old
+# results/ намеренно не исключён: таблицы и описание эксперимента нужны для сдачи.
+
+firmware/tmp*
+firmware/esp_idf_activate_agent/
